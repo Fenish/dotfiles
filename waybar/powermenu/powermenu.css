@@ -1,0 +1,43 @@
+@define-color	base  rgba(36, 39, 58, 1);
+@define-color	primary #88c0d0;
+@define-color	text  #cad3f5;
+
+
+* {
+  font-family: 'Inconsolata Nerd Font', monospace;
+  font-size: 14px;
+}
+
+#outer-box {
+    background-color: @base;
+}
+
+#entry {
+  background-color: @base;
+  
+}
+
+#text {
+  margin: 5px;
+  border: none;
+  color: @text;
+  
+}
+
+#entry arrow {
+  border: none;
+  color: @primary;
+}
+
+/* Selected Entry */
+#entry:selected {
+  border: 0.11em solid @primary;
+}
+
+#entry:selected #text {
+  color: @primary;
+}
+
+#entry:drop(active) {
+  background-color: @primary!important;
+}
